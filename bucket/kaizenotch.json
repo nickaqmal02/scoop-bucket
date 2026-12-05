@@ -1,5 +1,5 @@
 {
-    "version": "0.1.13",
+    "version": "0.2.0",
     "description": "Pomodoro timer and habit tracker in a pill at the top of your screen",
     "homepage": "https://github.com/nickaqmal02/KaizeNotch",
     "license": "MIT",
@@ -11,8 +11,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nickaqmal02/KaizeNotch/releases/download/v0.1.13/KaizeNotch_0.1.13_x64_portable.zip",
-            "hash": "e0236870e586fe596c1b380d1cd4373b6f639d2d3d3c9bd5a2107cf8cc90986b"
+            "url": "https://github.com/nickaqmal02/KaizeNotch/releases/download/v0.2.0/KaizeNotch_0.2.0_x64_portable.zip",
+            "hash": "e0b13e6da9cea3fa5dd05d6b63decf3305be9724097e63d0b7c4a36fda595425"
         }
     },
     "bin": "KaizeNotch.exe",
