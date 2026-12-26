@@ -1,18 +1,18 @@
 {
-    "version": "0.3.9",
+    "version": "0.4.0",
     "description": "Pomodoro timer and habit tracker in a pill at the top of your screen",
     "homepage": "https://github.com/nickaqmal02/KaizeNotch",
     "license": "MIT",
     "notes": [
         "Start KaizeNotch from the Start menu, then hover the pill at the top of your screen.",
-        "The power button at the top of the panel makes it open with Windows.",
+        "The three dots at the bottom right of the panel have Start with Windows, Prayer times, Share and Quit.",
         "Your data is kept in %APPDATA%\\KaizeNotch",
-        "To update later: quit KaizeNotch (the x in its panel), then run: scoop update; scoop update kaizenotch"
+        "To update later: quit KaizeNotch (three dots, then Quit KaizeNotch), then run: scoop update; scoop update kaizenotch"
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nickaqmal02/KaizeNotch/releases/download/v0.3.9/KaizeNotch_0.3.9_x64_portable.zip",
-            "hash": "bad1080e64c551979daea7f0530013c184621baae3472b911c58909d4460d696"
+            "url": "https://github.com/nickaqmal02/KaizeNotch/releases/download/v0.4.0/KaizeNotch_0.4.0_x64_portable.zip",
+            "hash": "afeab4502ee31b3b8a32d2206c841555c39fc79a4e380a99e8b99eb170b7286f"
         }
     },
     "bin": "KaizeNotch.exe",
